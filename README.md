@@ -12,6 +12,7 @@
 * 🏢 **Systems Engineer in Energy & Industrial IT:** Managing enterprise-grade infrastructure, Red Hat Enterprise Linux (RHEL) environments, and datacenter reliability for critical sectors.
 * 🏗️ **Software Architect:** Designing modular monoliths and scalable web/mobile platforms adhering strictly to **Domain-Driven Design (DDD)**, **Clean Architecture**, and **SOLID principles**.
 * 🔬 **Healthcare & Medical Imaging Background:** Bridging medical radiology technology and 3D computer vision/AI with rigorous clinical systems understanding.
+* ☁️ **Growing Toward AI Infrastructure:** Building on backend and systems experience toward AI infrastructure engineering: model pipelines, reliable deployment, and the operations behind them.
 * 🎯 **Engineering Discipline:** Focused on deterministic behavior, zero-downtime deployments, and pragmatic engineering rather than tech-stack hype.
 
 ---
@@ -21,19 +22,24 @@
 | Domain | Technologies & Frameworks |
 | :--- | :--- |
 | **Languages** | C/C++, Python, TypeScript, Dart, PHP, SQL, Bash |
-| **Backend & Architecture** | Laravel, NestJS, Express.js, Clean Architecture, Repository-Service Pattern, RESTful APIs |
-| **Mobile & Frontend** | Flutter, Next.js, React, Tailwind CSS |
-| **Databases & Storage** | PostgreSQL, MySQL, MongoDB, Redis |
-| **Systems, Cloud & DevOps** | Red Hat Enterprise Linux (RHEL), Docker, Kubernetes, CI/CD Pipelines, Datacenter Ops |
-| **AI & Medical Imaging** | Applied Machine Learning, 3D Vision-Language Systems, Medical Image Processing (CBCT/DICOM) |
+| **Backend & Architecture** | Laravel 11, NestJS, Express.js, Clean Architecture, Repository-Service Pattern, RESTful APIs |
+| **Mobile & Frontend** | Flutter, Next.js 14, React, Vite, Tailwind CSS |
+| **Databases & Storage** | PostgreSQL, Supabase, MySQL, MongoDB, Redis |
+| **Systems, Cloud & DevOps** | Red Hat Enterprise Linux (RHEL), Docker, Kubernetes, CI/CD Pipelines, Turborepo monorepos, Datacenter Ops |
+| **AI & Medical Imaging** | Applied Machine Learning (SVM, Random Forest, Gradient Boosting), Gemini API integration, 3D Vision-Language Systems, Medical Image Processing (CBCT/DICOM) |
 
 ---
 
 ## 📌 Featured Work & Architectures
 
-* **VitalWork** — Modular monolith platform connecting healthcare professionals with clinical institutions. Built with clean separation of concerns, role-based access control, and high-concurrency scheduling.
-* **PROSAFE** — Industrial safety and telemetry monitoring system built for cross-platform observability and strict fault tolerance.
-* **KERTAS Paleographer** — Machine learning pipeline engineered for the classification, feature extraction, and historical transcription of ancient manuscripts.
+* **[VitalWork](https://github.com/Abdelkouddous/VitalWork)** — Healthcare recruitment platform (MERN MVP) connecting clinics with healthcare professionals through role-based workflows and clinical taxonomies, built with clean separation of concerns.
+* **[PROSAFE](https://github.com/Abdelkouddous/prosafe)** — Workplace safety and security management platform: a Turborepo monorepo with a React admin dashboard and a NestJS API, covering real-time monitoring, incident management, and training tracking.
+* **[KERTAS Paleographer](https://github.com/Abdelkouddous/Kertas-paleographer)** — Machine learning classification system comparing SVM, Random Forest, Gradient Boosting, and AdaBoost over ChainCode and polygon features for historical manuscript analysis.
+* **[CarePulse](https://github.com/Abdelkouddous/care-pulse-v1)** — Healthcare platform with a Next.js 14 frontend and a Laravel 11 + Supabase backend, structured as a monorepo with security and compliance built in.
+* **[TieBraker](https://github.com/Abdelkouddous/TieBraker)** — TypeScript decision assistant that uses the Gemini API to produce weighted, analytical perspectives on dilemmas.
+* **[Sneaky DZ](https://github.com/Abdelkouddous/Sneaky-dz)** — Premium sneaker e-commerce monorepo with a clean split between the web client and the server-side API.
+* **[DZ Shop](https://github.com/Abdelkouddous/Phone-Accessories-Store-and-Dashboard)** — Local-first storefront and real-time admin dashboard for phone accessories retail in Algeria.
+* **[EduTech Starter](https://github.com/Abdelkouddous/EduTech-starter)** — Reusable API-first boilerplate (Laravel 11 + Sanctum + role permissions) for launching online academies and training platforms.
 * **Flux** — Real-time logistics and dispatch engine built using Laravel and Flutter, emphasizing resilient state handling and route coordination.
 
 ---
@@ -43,6 +49,7 @@
 * Advanced systems performance tuning and automation on enterprise Linux distributions.
 * Large-scale data engineering and distributed systems reliability (*Designing Data-Intensive Applications* principles).
 * Applied vision-language models for diagnostic and multimodal healthcare pipelines.
+* Deepening AI infrastructure skills: serving and deploying ML models, and making ML pipelines observable and reliable.
 
 ---
 
@@ -67,4 +74,3 @@ Reliability, low latency, maintainable contracts, and strict operational discipl
 
 * **GitHub:** [@Abdelkouddous](https://github.com/Abdelkouddous)
 * **Website:** [aymenhamel.com](http://www.aymenhamel.com)
-
