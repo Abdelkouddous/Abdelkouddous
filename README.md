@@ -40,7 +40,6 @@
 * **[Sneaky DZ](https://github.com/Abdelkouddous/Sneaky-dz)** — Premium sneaker e-commerce monorepo with a clean split between the web client and the server-side API.
 * **[DZ Shop](https://github.com/Abdelkouddous/Phone-Accessories-Store-and-Dashboard)** — Local-first storefront and real-time admin dashboard for phone accessories retail in Algeria.
 * **[EduTech Starter](https://github.com/Abdelkouddous/EduTech-starter)** — Reusable API-first boilerplate (Laravel 11 + Sanctum + role permissions) for launching online academies and training platforms.
-* **Flux** — Real-time logistics and dispatch engine built using Laravel and Flutter, emphasizing resilient state handling and route coordination.
 
 ---
 
