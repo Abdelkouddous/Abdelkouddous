@@ -3,7 +3,7 @@
 **Enterprise Systems Engineer | Full-Stack Architect | Applied AI**  
 *Operating at the intersection of mission-critical enterprise infrastructure, medical systems, and resilient software design.*
 
-[Portfolio](http://www.aymenhamel.com) • [LinkedIn](https://linkedin.com/in/aymen-hamel) • [Email](mailto:YOUR_EMAIL@example.com)
+[Portfolio](http://www.aymenhamel.com) • [LinkedIn](https://linkedin.com/in/aymen-hamel) • [Email](mailto:abdelkouddous.hamel@gmail.com)
 
 ---
 
