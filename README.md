@@ -75,7 +75,6 @@ Reliability, low latency, maintainable contracts, and strict operational discipl
   <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" width="49%" />
   <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" width="49%" />
 </p>
-<p align="center"><sub>Stats cards are regenerated daily by a GitHub Action.</sub></p>
 
 ---
 
