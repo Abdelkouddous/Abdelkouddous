@@ -25,10 +25,10 @@
 
 | Domain | Technologies & Frameworks |
 | :--- | :--- |
-| **Languages** | C/C++, Python, TypeScript, Dart, PHP, SQL, Bash |
-| **Backend & Architecture** | Laravel 11, NestJS, Express.js, Clean Architecture, Repository-Service Pattern, RESTful APIs |
-| **Mobile & Frontend** | Flutter, Next.js 14, React, Vite, Tailwind CSS |
-| **Databases & Storage** | PostgreSQL, Supabase, MySQL, MongoDB, Redis |
+| **Languages** | TypeScript, JavaScript, Python, PHP, Dart, SQL, C/C++, Bash |
+| **Backend & Architecture** | FastAPI, Laravel 11, Node.js, Express.js, NestJS, Clean Architecture, Repository-Service Pattern, RESTful APIs |
+| **Mobile & Frontend** | React, Next.js 14, React Native, Flutter, Vite, Tailwind CSS |
+| **Databases & Storage** | Oracle Database, PostgreSQL, SQLite, MySQL, MongoDB, Supabase, Redis |
 | **Systems, Cloud & DevOps** | Red Hat Enterprise Linux (RHEL), Docker, Kubernetes, CI/CD Pipelines, Turborepo monorepos, Datacenter Ops |
 | **AI & Medical Imaging** | Applied Machine Learning (SVM, Random Forest, Gradient Boosting), Gemini API integration, 3D Vision-Language Systems, Medical Image Processing (CBCT/DICOM) |
 
