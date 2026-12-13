@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="./assets/cover.png" alt="Aymene Abdelkouddous Hamel — Software & AI Engineer" width="100%" />
+</p>
+
 # Hello, I'm Aymene Abdelkouddous Hamel 👋
 
-**Enterprise Systems Engineer | Full-Stack Architect | Applied AI**  
+**Software & AI Engineer | Enterprise Systems Engineer | Full-Stack Architect**  
 *Operating at the intersection of mission-critical enterprise infrastructure, medical systems, and resilient software design.*
 
 [Portfolio](http://www.aymenhamel.com) • [LinkedIn](https://linkedin.com/in/aymen-hamel) • [Email](mailto:abdelkouddous.hamel@gmail.com)
@@ -12,7 +16,7 @@
 * 🏢 **Systems Engineer in Energy & Industrial IT:** Managing enterprise-grade infrastructure, Red Hat Enterprise Linux (RHEL) environments, and datacenter reliability for critical sectors.
 * 🏗️ **Software Architect:** Designing modular monoliths and scalable web/mobile platforms adhering strictly to **Domain-Driven Design (DDD)**, **Clean Architecture**, and **SOLID principles**.
 * 🔬 **Healthcare & Medical Imaging Background:** Bridging medical radiology technology and 3D computer vision/AI with rigorous clinical systems understanding.
-* ☁️ **Growing Toward AI Infrastructure:** Building on backend and systems experience toward AI infrastructure engineering: model pipelines, reliable deployment, and the operations behind them.
+* 🤖 **Growing as an AI Engineer:** Building on backend and systems experience to ship AI-powered products — LLM integration, model serving, and reliable deployment — with a focus on Industrial and HealthTech applications.
 * 🎯 **Engineering Discipline:** Focused on deterministic behavior, zero-downtime deployments, and pragmatic engineering rather than tech-stack hype.
 
 ---
@@ -48,7 +52,9 @@
 * Advanced systems performance tuning and automation on enterprise Linux distributions.
 * Large-scale data engineering and distributed systems reliability (*Designing Data-Intensive Applications* principles).
 * Applied vision-language models for diagnostic and multimodal healthcare pipelines.
-* Deepening AI infrastructure skills: serving and deploying ML models, and making ML pipelines observable and reliable.
+* Strengthening fundamentals: data structures & algorithms (CLRS), linear algebra for ML, and operating systems.
+* Building production AI features: LLM integration, model serving, and observable ML pipelines.
+* Preparing for the AWS Solutions Architect certification.
 
 ---
 
@@ -63,9 +69,13 @@ Reliability, low latency, maintainable contracts, and strict operational discipl
 ## 📊 Activity & Telemetry
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdelkouddous&show_icons=true&theme=radical&hide_border=true" alt="Aymene's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdelkouddous&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Contribution profile" width="100%" />
 </p>
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" width="49%" />
+</p>
+<p align="center"><sub>Stats cards are regenerated daily by a GitHub Action.</sub></p>
 
 ---
 
