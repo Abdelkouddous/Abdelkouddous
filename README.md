@@ -25,12 +25,13 @@
 
 | Domain | Technologies & Frameworks |
 | :--- | :--- |
-| **Languages** | TypeScript, JavaScript, Python, PHP, Dart, SQL, C/C++, Bash |
-| **Backend & Architecture** | FastAPI, Laravel 11, Node.js, Express.js, NestJS, Clean Architecture, Repository-Service Pattern, RESTful APIs |
-| **Mobile & Frontend** | React, Next.js 14, React Native, Flutter, Vite, Tailwind CSS |
-| **Databases & Storage** | Oracle Database, PostgreSQL, SQLite, MySQL, MongoDB, Supabase, Redis |
-| **Systems, Cloud & DevOps** | Red Hat Enterprise Linux (RHEL), Docker, Kubernetes, CI/CD Pipelines, Turborepo monorepos, Datacenter Ops |
-| **AI & Medical Imaging** | Applied Machine Learning (SVM, Random Forest, Gradient Boosting), Gemini API integration, 3D Vision-Language Systems, Medical Image Processing (CBCT/DICOM) |
+| **Languages** | Bash, C/C++, Dart, JavaScript, PHP, Python, SQL, TypeScript |
+| **Backend & Architecture** | Clean Architecture, Express.js, FastAPI, Laravel 11, NestJS, Node.js, Repository-Service Pattern, RESTful APIs |
+| **Frontend** | Next.js 14, React, Tailwind CSS, Vite |
+| **Mobile** | Flutter, React Native |
+| **Databases & Storage** | MongoDB, MySQL, Oracle Database, PostgreSQL, Redis, SQLite, Supabase |
+| **Systems, Cloud & DevOps** | CI/CD Pipelines, Datacenter Ops, Docker, Kubernetes, Red Hat Enterprise Linux (RHEL), Turborepo monorepos |
+| **AI & Medical Imaging** | 3D Vision-Language Systems, Applied Machine Learning (Gradient Boosting, Random Forest, SVM), Gemini API integration, Medical Image Processing (CBCT/DICOM) |
 
 ---
 
