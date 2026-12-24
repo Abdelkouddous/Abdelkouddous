@@ -37,14 +37,13 @@
 
 ## 📌 Featured Work & Architectures
 
-* **[VitalWork](https://github.com/Abdelkouddous/VitalWork)** — Healthcare recruitment platform (MERN MVP) connecting clinics with healthcare professionals through role-based workflows and clinical taxonomies, built with clean separation of concerns.
-* **[PROSAFE](https://github.com/Abdelkouddous/prosafe)** — Workplace safety and security management platform: a Turborepo monorepo with a React admin dashboard and a NestJS API, covering real-time monitoring, incident management, and training tracking.
-* **[KERTAS Paleographer](https://github.com/Abdelkouddous/Kertas-paleographer)** — Machine learning classification system comparing SVM, Random Forest, Gradient Boosting, and AdaBoost over ChainCode and polygon features for historical manuscript analysis.
-* **[CarePulse](https://github.com/Abdelkouddous/care-pulse-v1)** — Healthcare platform with a Next.js 14 frontend and a Laravel 11 + Supabase backend, structured as a monorepo with security and compliance built in.
-* **[TieBraker](https://github.com/Abdelkouddous/TieBraker)** — TypeScript decision assistant that uses the Gemini API to produce weighted, analytical perspectives on dilemmas.
-* **[Sneaky DZ](https://github.com/Abdelkouddous/Sneaky-dz)** — Premium sneaker e-commerce monorepo with a clean split between the web client and the server-side API.
-* **[DZ Shop](https://github.com/Abdelkouddous/Phone-Accessories-Store-and-Dashboard)** — Local-first storefront and real-time admin dashboard for phone accessories retail in Algeria.
-* **[EduTech Starter](https://github.com/Abdelkouddous/EduTech-starter)** — Reusable API-first boilerplate (Laravel 11 + Sanctum + role permissions) for launching online academies and training platforms.
+* **[VitalWork](https://github.com/Abdelkouddous/VitalWork)** — Healthcare recruitment platform connecting clinics with healthcare professionals through role-based workflows. MERN community edition with Socket.IO messaging, plus a Laravel 13 API (v2) in progress.
+* **[PROSAFE](https://github.com/Abdelkouddous/prosafe)** — Occupational health and safety platform: a Turborepo monorepo with a NestJS + PostgreSQL API, a React admin console, and an Expo mobile app for incident reporting, risk analysis, and training tracking.
+* **[KERTAS Paleographer](https://github.com/Abdelkouddous/Kertas-paleographer)** — Master's thesis project (2022) on historical manuscript classification, comparing SVM, Random Forest, Gradient Boosting, and AdaBoost over ChainCode and polygon features, with a Streamlit interface.
+* **[EduTech Starter](https://github.com/Abdelkouddous/EduTech-starter)** — White-label boilerplate for launching online academies: a Laravel 13 API (Sanctum, role permissions), a React 19 web app, and a Flutter mobile app, with Arabic and French support.
+* **[Sneaky DZ](https://github.com/Abdelkouddous/Sneaky-dz)** — Sneaker e-commerce monorepo: a framework-free JavaScript storefront (Vite) and a Laravel 12 + PostgreSQL modular monolith with guest checkout and server-side pricing.
+* **[Phone Accessories Store & Dashboard](https://github.com/Abdelkouddous/Phone-Accessories-Store-and-Dashboard)** — Local-first React 19 storefront and admin dashboard for phone accessories retail in Algeria, with delivery pricing for all 58 wilayas.
+* **[TieBraker](https://github.com/Abdelkouddous/TieBraker)** — AI decision assistant built with React and TypeScript that uses the Gemini API to turn a dilemma into pros and cons, a comparison table, or a SWOT analysis.
 
 ---
 
